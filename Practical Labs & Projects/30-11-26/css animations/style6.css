@@ -1,0 +1,19 @@
+.container{
+    height: 200px;
+    width: 150px;
+    border: 3px solid black;
+    background-color: blueviolet;
+    animation: move 2s linear infinite alternate;
+}
+
+@keyframes move{
+    from{
+        transform: translateX(5px);
+        transform: translateX(600px);
+
+    }
+    to{
+        transform: translateX(600px);
+        transform: translateX(600px);
+    }
+}

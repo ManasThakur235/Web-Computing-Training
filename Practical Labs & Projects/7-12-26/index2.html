@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function change_appearance() {
+        };
+
+        let btn = document.getElementById("btn");
+        btn.addEventListener("mouseover", change_appearance );
+            
+        btn.addEventListener("mouseout", function(event){
+            console.log(event);
+            console.log("Event type", event.type);
+            document.querySelector("p").innerHTML = 'Button mouse out!';
+            document.querySelector("div").style ="background-color: aqua";
+
+        });
+    </script>
+    <h1>Hello, World!</h1>
+    <button id="btn">Click Me</button>
+    <p>Lorem ipsum dolor sit amet.</p>
+    <div style="width: 100px; height: 100px; background-color: lightgray;">hii</div>
+</body>
+</html>

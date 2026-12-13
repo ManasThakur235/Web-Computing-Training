@@ -1,0 +1,42 @@
+h1 {
+    color: rgb(81, 16, 16);
+    font-family: Science Gothic, 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif, 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    border-style: solid;
+    text-align: center;
+}
+
+#p1 {
+    color: rgb(108, 22, 22);
+    font-family: cursive;
+    font-style: italic;
+    font-weight: bolder;
+    border: 4px dotted crimson;
+}
+
+#p2 {
+    color: rgb(119, 29, 29);
+    font-family: fantasy;
+    font-size: large;
+    border: 4px dotted rgb(121, 16, 16);
+    border-style: groove;
+
+}
+
+#p3 {
+    color: aliceblue;
+    font-family: sans-serif;
+    border-bottom: 4px solid burlywood;
+    border-top: 4px groove burlywood;
+    border-left: 6px double bisque;
+    border-right: 6px double bisque;
+}
+
+body {
+    /* background-image: linear-gradient(90deg, lightgreen,pink,yellow, white ); */
+    background-image: url("AC\ Shadows_Fan\ Kit_Key\ Art_Gold_Full-Logoless.jpg");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}

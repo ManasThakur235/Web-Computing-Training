@@ -1,0 +1,16 @@
+div{
+    background-color: rgb(168, 75, 255);
+    border: 5px dotted blueviolet;
+    display: flex;
+    width: 500px;
+}
+
+div.container1 {
+    background-color: aqua;
+    margin: 50px;
+    padding: 30px;
+    font-size: 20px;
+    width: 200px;
+    height: 300px;
+
+}

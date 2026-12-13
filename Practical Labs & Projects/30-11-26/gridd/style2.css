@@ -1,0 +1,13 @@
+div.container{
+    background-color: rgb(132, 128, 136);
+    display: grid;
+    border: 7px solid rgb(0, 0, 0);
+    height: 300px;
+    width: 60%;
+    grid-template-columns: 25% 25% 25% 25%;
+}
+.nested{
+    background-color: aqua;
+    border: 3px solid black;
+    margin: 2%;
+}

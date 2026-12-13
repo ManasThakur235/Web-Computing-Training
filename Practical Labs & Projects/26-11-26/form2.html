@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+
+<body>
+    <div>
+        <h1>FORM!!!</h1>
+    </div>
+    <p>HTML Form!!</p>
+
+    <form action="" method="post">
+        <label for="user">name</label>
+        <input type="text" id="uname" name="user"><br><br>
+        <label for="uemail">email</label>
+        <input type="email" id="uemail" name="uemail"><br><br>
+        <label for="pass">password</label>
+        <input type="password" id="password" name="pass"><br><br>
+        <label for="unum">number</label>
+        <input type="number" id="unum" name="unum"><br><br>
+        <label for="url">url</label>
+        <input type="url" id="url" name="url"><br><br>
+
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob"><br><br>
+        <label for="time">Time</label>
+        <input type="time" id="time"><br><br>
+        <label for="dtl">Date-Time</label>
+        <input type="datetime-local" id="dtl"><br><br>
+        <label for="month">Month</label>
+        <input type="month" id="month"><br><br>
+        <label for="week">Week</label>
+        <input type="week" id="week"><br><br>
+        <button type="submit">Submit</button>
+    </form>
+    <form action="">
+        <p>Select your subs</p>
+        <label for="interest-html">Subjects:-</label><br><br>
+        <label for="interest-html">html</label>
+        <input type="checkbox" id="interest-html" value="html" name="interest"><br><br>
+        <label for="interest-css">css</label>
+        <input type="checkbox" id="interest-css" value="css" name="interest"><br><br>
+        <label for="interest-js">js</label>
+        <input type="checkbox" id="interest-js" value="js" name="interest"><br><br>
+        <label for="interest">Gender</label><br>
+        <label for="gender">Male</label>
+        <input type="radio" id="male" value="male" name="gender"><br><br>
+        <label for="gender">Female</label>
+        <input type="radio" id="female" value="female" name="gender"><br><br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button><br><br><br>
+
+    </form>
+
+    <form action="">
+        <label for="">Select Subjects:</label><br><br>
+        <select name="" id="" required>
+            <option value="">Select any</option>
+            <option value="html">html</value>
+
+            <option value="css">css</value>
+
+            <option value="js">js</value>
+        </select><br><br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+    <br><br>
+    <form action="">
+        <select name="technology">
+            <optgroup label="Web Dev">
+                <option value="html">Hyper Text Markup Lang</option>
+                <option value="js">JavaScript</option>
+                <option value="css">Cascading Style Sheet</option>
+
+            </optgroup>
+
+            <optgroup label="Programming">
+                <option value="python">Python</option>
+                <option value="java">Java</option>
+                <option value="php">PHP</option>
+
+            </optgroup>
+
+        </select><br><br>
+        <button type="submit">Submit</button><br><br>
+        <label for="message">Message / Comments:</label><br>
+        <textarea name="message" id="message" rows="5" cols="40" placeholder="Write your message" maxlength="50">
+
+</textarea><br><br>
+    </form>
+    <form action="" enctype="multipart/form-data">
+        <label for="">Upload your file</label><br>
+        <input type="file" id="" name="" accept=".png,.jpg,.jpeg"><br><br>
+
+        <label for="">Upload your files</label><br>
+        <input type="file" id="" name="" accept="image/*,.pdf"><br><br>
+
+        <input type="color" name="" id="" value="#FF00000"><br><br>
+
+        <input type="range" min="1" max="10" value="2"><br><br>
+
+        <label for="">This is disabled input</label><br>
+        <input type="text" id="" name="" value="xyz" disabled><br><br>
+
+         <label for="">This is read-only input</label><br>
+        <input type="text" id="" name="" value="wasd" readonly>
+
+    </form>
+</body>
+
+</html>

@@ -1,0 +1,20 @@
+:root{
+   --primarycolor: beige;
+   --h1fontsize:20px;
+}
+
+body{
+    background-color: var(--primarycolor);
+    font-size: var(--h1fontsize);
+}
+
+@media (max-width: 600px){
+    :root{
+        h1{
+            font-size: 30px;
+        }
+        body{
+            background-color: aqua;
+        }
+    }
+}
