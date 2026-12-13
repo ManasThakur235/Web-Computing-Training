@@ -26,4 +26,4 @@ Web-Computing-Training/
 ```
 ## Practical Work
 
-All practical exercises, source files and supporting materials are organized inside the `Practical-Labs` directory.
+All practical exercises, source files and supporting materials are organized inside the `Practical Labs & Projects` directory.
