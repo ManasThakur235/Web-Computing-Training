@@ -20,8 +20,7 @@ Web-Computing-Training/
     ├── 4-12-26/                 
     ├── 7-12-26
     ├── 10-12-26/  
-    ├── 11-12-26(SQL)/         
-    ├── webapp js/           
+    ├── 11-12-26(SQL)/          
     ├── Portfolio/               
     └── webappjs/
 ```
