@@ -9,12 +9,18 @@ A collection of hands-on practical labs, exercises, and mini-projects completed 
 ```text
 Web-Computing-Training/
 └── Practical Labs & Projects/
-    ├── 25-11-26  to 28-11-26/   # Core Web Fundamentals (HTML & CSS)
-    ├── 30-11-26/                # CSS Animations & Interactive Hover Effects
-    ├── 1-12-26   to 3-12-26/    # Layout, Styling & Responsive Design
-    ├── 4-12-26/                 # Git & Version Control Practice
-    ├── 7-12-26   to 10-12-26/   # JavaScript & Dynamic Web Pages
-    ├── 11-12-26(SQL)/           # SQL Queries & Database Schemas
-    ├── webapp js/               # JavaScript Web Application
-    ├── Portfolio/               # Personal Portfolio Website
-    └── witch/                   # Mini Web Project
+    ├── 25-11-26/
+    ├── 26-11-26/
+    ├── 27-11-26/
+    ├── 28-11-26/   
+    ├── 30-11-26/               
+    ├── 1-12-26/
+    ├── 2-12-26/
+    ├── 3-12-26/    
+    ├── 4-12-26/                 
+    ├── 7-12-26
+    ├── 10-12-26/  
+    ├── 11-12-26(SQL)/         
+    ├── webapp js/           
+    ├── Portfolio/               
+    └── witch/                
