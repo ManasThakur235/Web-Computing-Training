@@ -23,4 +23,8 @@ Web-Computing-Training/
     ├── 11-12-26(SQL)/         
     ├── webapp js/           
     ├── Portfolio/               
-    └── webappjs/                
+    └── webappjs/
+```
+## Practical Work
+
+All practical exercises, source files and supporting materials are organized inside the `Practical-Labs` directory.
